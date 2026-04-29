@@ -1,0 +1,16 @@
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / temp files
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Optional local AI/agent folders
+.claude/
+.claudian/
+.obsidian/
+.agent/
