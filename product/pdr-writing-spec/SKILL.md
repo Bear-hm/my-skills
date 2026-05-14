@@ -1,23 +1,22 @@
 ---
-name: pdr-writing-spec
+
+## name: pdr-writing-spec
 description: Turn the current conversation context into a PDR document. Use when user wants a complete PDR draft from existing context.
----
 
 This skill takes the current conversation context and codebase understanding and produces a PDR. Do NOT interview the user — just synthesize what you already know.
 
 ## Process
 
 1. Explore the repo to understand the current state of the codebase, if you haven't already.
-
 2. Sketch out the major modules you will need to build or modify to complete the implementation. Actively look for opportunities to extract deep modules that can be tested in isolation.
 
 A deep module (as opposed to a shallow module) is one which encapsulates a lot of functionality in a simple, testable interface which rarely changes.
 
 Check with the user that these modules match their expectations. Check with the user which modules they want tests written for.
 
-3. Write the PDR using the template below.
+1. Write the PDR using the template below.
 
-<pdr-template>
+
 
 ## Problem Statement
 
@@ -31,11 +30,9 @@ The solution to the problem, from the user's perspective.
 
 A LONG, numbered list of user stories. Each user story should be in the format of:
 
-1. As an <actor>, I want a <feature>, so that <benefit>
+1. As an , I want a , so that 
 
-<user-story-example>
 1. As a mobile bank customer, I want to see balance on my accounts, so that I can make better informed decisions about my spending
-</user-story-example>
 
 This list of user stories should be extremely extensive and cover all aspects of the feature.
 
@@ -69,4 +66,3 @@ A description of the things that are out of scope for this PDR.
 
 Any further notes about the feature.
 
-</pdr-template>
